@@ -1,20 +1,20 @@
 {
-  "name": "libdebug",
-  "package": "libdebug",
-  "version": "1.0.0",
-  "title": "مكتبة libdebug — مكتبة libdebug للغة APL للغة APL",
-  "description": "مكتبة libdebug للغة APL. كلمات عربية للغة APL تلف حزمة libdebug.",
-  "entry": "libdebug_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "libdebug"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "libdebug"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-libdebug"
+ "name": "libdebug",
+ "package": "libdebug",
+ "version": "1.0.0",
+ "title": "مكتبة libdebug للغة APL",
+ "description": "مكتبة libdebug للغة APL. كلمات عربية للغة APL تلف حزمة libdebug.",
+ "entry": "libdebug_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "libdebug"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "libdebug"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-libdebug"
 }
