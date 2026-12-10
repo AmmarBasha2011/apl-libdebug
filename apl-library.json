@@ -3,7 +3,7 @@
  "package": "libdebug",
  "version": "1.0.0",
  "title": "مكتبة libdebug للغة APL",
- "description": "مكتبة libdebug للغة APL. كلمات عربية للغة APL تلف حزمة libdebug.",
+ "description": "تنقيح الملفات التنفيذية برمجيًا بأسماء عربية: معمارية aarch64 وحساب القفزات.",
  "entry": "libdebug_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
